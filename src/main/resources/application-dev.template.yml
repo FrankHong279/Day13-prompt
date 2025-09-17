@@ -1,0 +1,8 @@
+spring:
+  ai:
+    openai:
+      base-url: https://dashscope.aliyuncs.com/compatible-mode
+      api-key: sk # 就不传我的key了，用这个模型是可以跑的
+      chat:
+        options:
+          model: qwen-plus
